@@ -1,3 +1,4 @@
+# For Windows:
 Assuming Spyder as well as Python are installed on Windows you perform the following steps to make librarys available in Spyder:
 
 Navigate to the location where you installed Anaconda
@@ -14,6 +15,10 @@ Activate the virtual environment:
 
 `activate myenv`
 
+Install packages to environment:
+
+`conda install -n somenameofmyenvironment [packagename]`
+
 Install Spyder within the environment:
 
 `conda install spyder`
@@ -21,3 +26,13 @@ Install Spyder within the environment:
 Run Spyder:
 
 `spyder`
+
+Deactivate environment:
+
+`source deactivate`
+
+Delete environment:
+
+`conda remove -n somenameofmyenvironment -all`
+
+***
