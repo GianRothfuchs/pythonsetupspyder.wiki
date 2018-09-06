@@ -35,4 +35,8 @@ Delete environment:
 
 `conda remove -n somenameofmyenvironment -all`
 
+Provides List with all environments known by conda:
+
+`conda env list`
+
 ***
