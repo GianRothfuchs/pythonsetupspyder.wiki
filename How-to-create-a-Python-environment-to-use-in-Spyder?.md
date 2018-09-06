@@ -29,7 +29,7 @@ Run Spyder:
 
 Deactivate environment:
 
-`source deactivate`
+`source deactivate` (MAC)
 
 Delete environment:
 
