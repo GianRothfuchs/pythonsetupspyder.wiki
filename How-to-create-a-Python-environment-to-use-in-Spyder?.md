@@ -11,7 +11,7 @@ Create a virtual enviornment:
 
 Activate the virtual environment:
 
-`source activate myenv`
+`source activate myenv` (Mac)
 
 `activate myenv`
 
